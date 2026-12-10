@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/adebayomoses/adebayomoses.r-universe.dev
 	branch = HEAD
+[submodule "cbppanel"]
+	path = cbppanel
+	url = https://github.com/adebayomoses/cbppanel
 [submodule "rpspanel"]
 	path = rpspanel
 	url = https://github.com/adebayomoses/rpspanel
